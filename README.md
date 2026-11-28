@@ -18,6 +18,7 @@
 
 | 软件 | 用来做什么 | 支持系统 | 难度 | 教程 |
 |---|---|---|---|---|
+| Seelen UI | Windows 全套高颜值桌面与平铺分屏环境：自动隐藏原任务栏并换上灵动顶栏与居中 Dock、按壁纸动态取色、自动平铺分屏、悬浮媒体控制与桌面小组件，退出即恢复原样 | 仅 Windows 10 / 11（x64 / ARM64） | 简单（微软商店 / WinGet / 签名安装包一键安装） | [apps/seelen-ui.md](apps/seelen-ui.md) |
 | eSearch | 跨平台开源截屏、离线 OCR 与屏幕翻译：框选离线识别 11 类文字、万向滚动长截屏、3 秒定时屏幕翻译贴图、桌面透明贴图与自动运镜超级录屏 | Windows 10/11 / macOS / Linux | 简单（安装包或便携解压即用） | [apps/esearch.md](apps/esearch.md) |
 | Ludusavi | 游戏存档一键备份与多版本恢复：支持 19,000+ 款游戏存档与注册表扫描，支持差异压缩、关键进度锁定、换电脑路径重定向、启动自动备份与网盘防冲突同步 | Windows / macOS / Linux / Steam Deck | 简单（单文件绿色解压即用，内置简体中文） | [apps/ludusavi.md](apps/ludusavi.md) |
 | Handy | 本地离线开源语音转文字：按住快捷键说话直输任意窗口，内置 Silero VAD 降噪与 Whisper/Qwen3-ASR/Fun-ASR 等 76 款离线模型，支持音视频文件转写，不上传云端 | Windows / macOS / Linux | 简单（安装包或包管理器一键安装） | [apps/handy.md](apps/handy.md) |
