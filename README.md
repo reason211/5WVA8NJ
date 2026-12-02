@@ -18,6 +18,7 @@
 
 | 软件 | 用来做什么 | 支持系统 | 难度 | 教程 |
 |---|---|---|---|---|
+| VERT | 新一代纯本地开源文件格式转换器：图片、音频、文档全在本机 WebAssembly 处理无大小限制、无广告，支持 250+ 格式批量互转与打包下载 | 浏览器即用（Windows / macOS / Linux / 手机，可本地部署） | 简单（官网直接用，或 Bun/Docker 启动） | [apps/vert.md](apps/vert.md) |
 | TypeWords | 开源英语单词与文章打字练习：跟打/听写/默写、FSRS 记忆曲线自动复习、美英发音与词根词源、新概念双语逐句听写、自动错词本与本地存储 | 浏览器即用（Windows / macOS / Linux 可本地部署） | 简单（官网直接用，或 Node.js + pnpm 启动） | [apps/typewords.md](apps/typewords.md) |
 | PdfCraft | 纯 Rust 离线开源 PDF 工作台：多文档合并拆分、缩略图拖拽重排、OCR 识别高亮校对低置信度词、交互表单填写与加密脱敏，带便携免装版 | Windows / macOS / Linux / FreeBSD | 简单（官网或 GitHub 安装包 / 绿色便携版即用） | [apps/pdfcraft.md](apps/pdfcraft.md) |
 | Seelen UI | Windows 全套高颜值桌面与平铺分屏环境：自动隐藏原任务栏并换上灵动顶栏与居中 Dock、按壁纸动态取色、自动平铺分屏、悬浮媒体控制与桌面小组件，退出即恢复原样 | 仅 Windows 10 / 11（x64 / ARM64） | 简单（微软商店 / WinGet / 签名安装包一键安装） | [apps/seelen-ui.md](apps/seelen-ui.md) |
