@@ -18,6 +18,7 @@
 
 | 软件 | 用来做什么 | 支持系统 | 难度 | 教程 |
 |---|---|---|---|---|
+| DLSS Swapper | 开源游戏超分动态库管理工具（GPL-3.0）：不用等游戏官方更新，自动扫描 7 大游戏库，安全下载校验并一键切换 DLSS / FSR 3.1 / XeSS 版本，支持多款游戏批量替换与 `.dlsss` 原版备份一键还原 | Windows 10 64-bit（20H1+） / Windows 11 | 简单（安装版或绿色便携版解压即用，内置简体中文） | [apps/dlss-swapper.md](apps/dlss-swapper.md) |
 | Trilium | 开源跨平台树形个人知识库与笔记本：支持无限层级目录树与一稿多挂克隆、所见即所得富文本与表格公式、内置日历看板、交互画布（Canvas）、单篇加密保护与内置简体中文 | Windows / macOS / Linux / Android | 简单（下载官方安装包或便携版即用） | [apps/trilium.md](apps/trilium.md) |
 | Vibe | 完全离线开源音视频转文字与字幕工具：拖入录音、网课或视频秒出逐句带时间轴文稿，支持批量队列、多语言自动检测、本地 Whisper/Parakeet/Nemotron 模型与导出 SRT/VTT/TXT/PDF/HTML | Windows / macOS / Linux | 简单（下载官方安装包即用，按需下模型） | [apps/vibe.md](apps/vibe.md) |
 | VoiceStudio | 开源本地配音与声音克隆工作台（AGPL-3.0）：支持 646 种语言、5–15 秒样音克隆、文字捏声、视频自动翻译对齐配音与 19 款语音引擎，无账号全本地运行 | Windows / macOS Apple Silicon / Linux / Android | 简单（下载官方安装包即用，按需下模型） | [apps/voicestudio.md](apps/voicestudio.md) |
