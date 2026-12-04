@@ -22,6 +22,7 @@
 | Trilium | 开源跨平台树形个人知识库与笔记本：支持无限层级目录树与一稿多挂克隆、所见即所得富文本与表格公式、内置日历看板、交互画布（Canvas）、单篇加密保护与内置简体中文 | Windows / macOS / Linux / Android | 简单（下载官方安装包或便携版即用） | [apps/trilium.md](apps/trilium.md) |
 | Vibe | 完全离线开源音视频转文字与字幕工具：拖入录音、网课或视频秒出逐句带时间轴文稿，支持批量队列、多语言自动检测、本地 Whisper/Parakeet/Nemotron 模型与导出 SRT/VTT/TXT/PDF/HTML | Windows / macOS / Linux | 简单（下载官方安装包即用，按需下模型） | [apps/vibe.md](apps/vibe.md) |
 | VoiceStudio | 开源本地配音与声音克隆工作台（AGPL-3.0）：支持 646 种语言、5–15 秒样音克隆、文字捏声、视频自动翻译对齐配音与 19 款语音引擎，无账号全本地运行 | Windows / macOS Apple Silicon / Linux / Android | 简单（下载官方安装包即用，按需下模型） | [apps/voicestudio.md](apps/voicestudio.md) |
+| Copyparty | 开源单文件高速网页私人网盘（MIT）：浏览器免装客户端互传、up2k 断点续传去重、边传边下、打包 zip 下载与六种共享协议 | Windows / macOS / Linux（浏览器跨端访问） | 简单（下载 `copyparty.exe` 或 `copyparty-sfx.py` 一条命令运行） | [apps/copyparty.md](apps/copyparty.md) |
 | shadPS4 | 跨平台开源 PS4 模拟器（C++23 + Vulkan）：普通电脑高帧运行自备 PS4 独占游戏备份与自制程序，支持全屏与 Xbox/PS 手柄即插即用 | Windows x64 / Linux / macOS 26+ Apple Silicon | 简单（下载官方 QtLauncher 压缩包解压即用） | [apps/shadps4.md](apps/shadps4.md) |
 | PPTist | 基于 Vue3 + TypeScript 的开源在线 PPT 编辑器：文字/形状/9类图表/公式全支持，导入与导出 PPTX、JSON、图片、PDF，支持模板式 AIPPT | 浏览器在线访问（Windows / macOS / Linux 可本地部署） | 简单（在线打开即用，或 Node.js >= 20 本地启动） | [apps/pptist.md](apps/pptist.md) |
 | VERT | 新一代纯本地开源文件格式转换器：图片、音频、文档全在本机 WebAssembly 处理无大小限制、无广告，支持 250+ 格式批量互转与打包下载 | 浏览器即用（Windows / macOS / Linux / 手机，可本地部署） | 简单（官网直接用，或 Bun/Docker 启动） | [apps/vert.md](apps/vert.md) |
