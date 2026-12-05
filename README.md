@@ -171,6 +171,7 @@
 | Joplin | 开源笔记：分层整理、全文搜索、待办清单和多端同步 | Windows / macOS / Linux / Android / iOS | 简单（含官方包校验） | [apps/joplin.md](apps/joplin.md) |
 | Sherlock | 一个用户名查遍四百多个网站 | Windows / macOS / Linux | 简单（需 Python） | [apps/sherlock.md](apps/sherlock.md) |
 | System Informer | Windows 进程树、查文件占用解锁、网络与磁盘抓现行、GPU 温度监控 | 仅 Windows | 简单（含官方包校验） | [apps/systeminformer.md](apps/systeminformer.md) |
+| Deskreen | 手机平板电视扫码变电脑无线副屏，支持单窗口隔离投屏与自动画质调节 | Windows / macOS / Linux（接收端全浏览器免装） | 简单 | [apps/deskreen.md](apps/deskreen.md) |
 
 ---
 
