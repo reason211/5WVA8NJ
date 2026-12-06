@@ -19,6 +19,7 @@
 - **Windows（推荐便携版或标准安装版）：** 下载 `peazip_portable-*.WIN64.zip` 解压后直接双击 `peazip.exe` 运行；或运行 `peazip-*.WIN64.exe` 安装包完成安装（全程无广告及第三方捆绑，首次若见 Windows Defender 提示请确认官方来源后由用户决定运行）。
 - **macOS：** 下载对应芯片的 `.dmg` 镜像打开，将 `PeaZip.app` 拖入「应用程序」文件夹；若系统提示未知开发者，需由用户前往「系统设置 → 隐私与安全性」点击仍要打开。
 - **Linux：** 下载 `.deb` / `.rpm` 安装包按发行版安装，或直接解压 `.tar.gz` 便携包运行。
+- **BSD：** 在 GitHub Releases 获取 `peazip_portable-*.BSD.GTK2.x86_64.tar.gz`，解压后直接运行（如需 GTK2 依赖请由用户自行确认系统库）。
 
 ## 验证方法
 
