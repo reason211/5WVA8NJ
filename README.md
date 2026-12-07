@@ -152,7 +152,7 @@
 | LunaTranslator | 日文游戏实时翻译：从游戏里读出台词翻成中文，支持截图识别、假名注音、语音朗读 | Windows | 简单 | [apps/lunatranslator.md](apps/lunatranslator.md) |
 | Logseq | 双链大纲笔记 | Windows / macOS（部分还有 Linux、手机版） | 简单 | [apps/logseq.md](apps/logseq.md) |
 | darktable | 免费RAW修图 | Windows / macOS（部分还有 Linux、手机版） | 简单 | [apps/darktable.md](apps/darktable.md) |
-| Windhawk | Windows随心改造 | 仅 Windows（个别也支持 Linux） | 简单 | [apps/windhawk.md](apps/windhawk.md) |
+| Windhawk | Windows界面定制 | 仅 Windows 10/11 | 简单 | [apps/windhawk.md](apps/windhawk.md) |
 | Twinkle Tray | 任务栏一拖调亮度 | 仅 Windows（个别也支持 Linux） | 简单 | [apps/twinkle-tray.md](apps/twinkle-tray.md) |
 | Flameshot | 截图同时标注打码 | Windows / macOS（部分还有 Linux、手机版） | 简单 | [apps/flameshot.md](apps/flameshot.md) |
 | Playnite | 各平台游戏一个库全管 | 仅 Windows（个别也支持 Linux） | 简单 | [apps/playnite.md](apps/playnite.md) |
