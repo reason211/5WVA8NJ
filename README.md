@@ -18,6 +18,7 @@
 
 | 软件 | 用来做什么 | 支持系统 | 难度 | 教程 |
 |---|---|---|---|---|
+| Squoosh | 谷歌开源纯本地图片压缩与格式转换器（Apache-2.0）：内置 MozJPEG / AVIF / WebP / OxiPNG 等 9 种专业编码器、左右分割线实时放大对比画质与体积、修改尺寸与调色板减色，WebAssembly 本机处理不上传服务器且支持 PWA 离线安装 | 浏览器即用（Win / Mac / Linux / 手机，支持 PWA 离线安装与源码本地部署） | 简单（打开网页即用，或一行命令本地启动） | [apps/squoosh.md](apps/squoosh.md) |
 | Anx Reader | 跨平台开源电子书阅读器（MIT）：支持 EPUB/MOBI/AZW3/FB2/TXT/PDF 6 种格式、原文译文逐段对照翻译、AI 总结思维导图、WebDAV 四端进度笔记同步、听书与阅读热力图 | Windows / macOS / Android / iOS | 简单（安装包、便携包或商店直接安装，AI 与同步按需自行配置） | [apps/anx-reader.md](apps/anx-reader.md) |
 | PeaZip | 跨平台开源免费文件压缩与归档管理器（LGPL-3.0）：无广告无捆绑，支持 200+ 种压缩格式解压互转、分卷加密与密钥文件双因素防护、哈希校验、查重及导出命令行脚本，提供免安装便携版 | Windows / macOS / Linux / BSD | 简单（安装包或免安装便携版解压即用，支持简体中文） | [apps/peazip.md](apps/peazip.md) |
 | Magpie | 开源 Windows 窗口与游戏超分辨率全屏工具（GPL-3.0）：内置 46 类缩放与滤镜效果（Anime4K、AMD FSR、NVIDIA NIS、CRT 着色器等），热键或 3 秒定时将老游戏、动漫、模拟器小窗口实时拉满高清全屏，非侵入式不改游戏原文件 | Windows 10 v1903+ / Windows 11（x64 / ARM64，需 DX11） | 简单（官方绿色便携压缩包解压双击即用，内置简体中文） | [apps/magpie.md](apps/magpie.md) |
