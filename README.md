@@ -58,7 +58,7 @@
 | WinMerge | 文件与文件夹差异对比合并：两份文档、CSV 表格、图片或文件夹并排对比，颜色标出修改处并一键合并 | 仅 Windows | 简单（安装或便携版即用） | [apps/winmerge.md](apps/winmerge.md) |
 | Sandboxie | Windows 沙盒隔离工具：陌生软件右键放进沙盒运行，不改原系统、可单独断网，关掉一键清空不留垃圾 | Windows 7 及以上 | 简单（装驱动需管理员确认） | [apps/sandboxie.md](apps/sandboxie.md) |
 | Notesnook | 端到端加密开源笔记：笔记在本机先加密再同步，支持待办清单、表格、折叠大纲、数学公式和跨设备同步，免费无限笔记 | Windows / macOS / Linux / Android / iOS | 简单 | [apps/notesnook.md](apps/notesnook.md) |
-| Kando | 圆形技能轮盘菜单：按住快捷键呼出轮盘，鼠标一甩直达常用软件、网页、快捷键和系统控制，支持多层嵌套和各种酷炫主题 | Windows / macOS / Linux | 简单（macOS 需辅助功能权限） | [apps/kando.md](apps/kando.md) |
+| Kando | 跨平台高颜值圆形轮盘快捷菜单（MIT）：一按快捷键呼出轮盘、画折线盲划多层子菜单、按当前软件自动切换轮盘、15 种动作积木多步工作流与游戏手柄/数位板支持，内置简体中文 | Windows（含绿色便携版） / macOS / Linux | 简单（安装版或绿色解压即用，macOS 需开辅助功能权限） | [apps/kando.md](apps/kando.md) |
 | Text-Grab | 屏幕文字提取：按住快捷键在屏幕上框选，图片、网页、视频里不能复制的文字毫秒级提取并复制到剪贴板，支持表格提取、全屏识字，本地离线 | Windows 10 / 11 | 简单 | [apps/text-grab.md](apps/text-grab.md) |
 | Navidrome | 自建音乐服务器：电脑里的歌扫成曲库，浏览器直接播，手机用一百多款兼容 App 连上随时听；FLAC 无损、边播边转码、歌词、多用户各自歌单，新歌自动入库 | Windows / macOS / Linux | 中等（本地服务，装好用浏览器访问） | [apps/navidrome.md](apps/navidrome.md) |
 | Krita | 专业开源数字绘画：数位板压感支持，一百多种专业笔刷，自带算法防抖消除手抖，透视辅助尺画背景不歪，漫画网格与对话框素材，手绘逐帧动画，PSD 格式完整读写 | Windows / macOS / Linux / Android | 简单（安装即用，支持便携版） | [apps/krita.md](apps/krita.md) |
