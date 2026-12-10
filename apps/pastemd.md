@@ -20,7 +20,7 @@
 ## 安装步骤
 
 - **Windows**：下载 `PasteMD_pandoc-Setup_v0.1.7.4.exe`，双击按安装向导完成，启动后程序常驻右下角系统托盘。
-- **macOS**：打开 `PasteMD-0.1.7.4.dmg`，将 `PasteMD.app` 拖进「应用程序」；如使用自建/未内置 Pandoc 环境，可在配置里指定本地 Pandoc 路径（`brew install pandoc`），首次启动按系统弹窗授予辅助功能、输入监控与自动化权限。
+- **macOS**：打开 `PasteMD-0.1.7.4.dmg`，将 `PasteMD.app` 拖进「应用程序」（发布版 DMG 已自带打包 Pandoc；若自行从源码运行可通过 `brew install pandoc` 补充），首次启动按系统弹窗授予辅助功能、输入监控与自动化权限。
 
 ## 验证方法
 
