@@ -2,7 +2,7 @@
 
 - 项目主页：https://github.com/storytold/filmcraft（Apache-2.0 / MIT 双许可），官网 https://getartcraft.com/apps/filmcraft
 - 说明：纯 Rust 从零编写的开源非线性视频剪辑工作台，无需另装 FFmpeg、不用订阅会员，即可在本地完成多轨剪辑、三点编辑与动态修剪、色轮与示波器调色、90 多种视频特效与约 30 种转场、关键帧曲线、广播级响度监控与自动闪避混音，并支持与 PR/Final Cut/达芬奇互导时间线及接入 AI 智能体命令驱动剪辑。
-- 支持系统：Windows（x64 / ARM64 / x86 安装版或便携版）、macOS（Apple Silicon + Intel 通用 DMG）、Linux（AppImage / Flatpak / `.deb` / `.rpm` / tarball）、FreeBSD 与浏览器 WebAssembly 版。
+- 支持系统：Windows（x64 / ARM64 安装版或便携版）、macOS（Apple Silicon + Intel 通用 DMG）、Linux（AppImage / Flatpak / `.deb` / `.rpm` / tarball）、FreeBSD 与浏览器 WebAssembly 版。
 
 ## 下载渠道（按优先级）
 
