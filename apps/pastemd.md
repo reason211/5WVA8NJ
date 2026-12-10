@@ -2,7 +2,7 @@
 
 - 项目主页：https://github.com/RICHQAQ/PasteMD（AGPL-3.0 许可）
 - 官网文档：https://pastemd.richqaq.cn/
-- 作用：从 DeepSeek、ChatGPT、豆包等网页复制回答或 Markdown 后，按一次快捷键（默认 `Ctrl+Shift+B`）就能自动转换格式和数学公式，直接插进 Word、WPS、Excel、PowerPoint 或 OneNote 光标位置，不用手动删 `###`、`*` 号或重打公式。
+- 作用：从 DeepSeek、ChatGPT、豆包等网页复制回答或 Markdown 后，按一次快捷键（默认 `Ctrl+Shift+B`）就能自动转换格式和数学公式，直接插进 Word、WPS 或 Excel 光标位置，还支持给语雀、Overleaf、QQ 等应用按窗口匹配专属粘贴方式，不用手动删 `###`、`*` 号或重打公式。
 - 支持系统：Windows 10 / 11（提供自带 Pandoc 的一体化安装包）、macOS（Apple Silicon / Intel）
 
 ## 下载渠道（按优先级）
