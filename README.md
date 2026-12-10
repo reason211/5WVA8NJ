@@ -18,6 +18,7 @@
 
 | 软件 | 用来做什么 | 支持系统 | 难度 | 教程 |
 |---|---|---|---|---|
+| FilmCraft | 纯 Rust 开源非线性视频剪辑工作台（Apache-2.0 / MIT）：不用另装 FFmpeg、无会员墙，内置三点剪辑与多轨时间线、色轮与示波器调色、90+ 特效、广播级响度监控、XML/AAF/OTIO 互通及 650+ 条 AI 可驱动命令 | Windows（含便携版） / macOS / Linux / FreeBSD / Web | 简单（安装包或便携解压即用） | [apps/filmcraft.md](apps/filmcraft.md) |
 | Sioyek | 专为学术论文与厚教材打造的开源 PDF 阅读器（GPL-3.0）：无超链接图表公式智能跳转（Smart Jump）、右键原地悬浮预览图表（Overview）、双屏同步传送门（Portals）、26 种高亮分类检索与单键字母书签 | Windows（含便携版） / macOS / Linux | 简单（解压便携包或安装即用，macOS 遇提示按常见问答清隔离属性） | [apps/sioyek.md](apps/sioyek.md) |
 | Squoosh | 谷歌开源纯本地图片压缩与格式转换器（Apache-2.0）：内置 MozJPEG / AVIF / WebP / OxiPNG 等 9 种专业编码器、左右分割线实时放大对比画质与体积、修改尺寸与调色板减色，WebAssembly 本机处理不上传服务器且支持 PWA 离线安装 | 浏览器即用（Win / Mac / Linux / 手机，支持 PWA 离线安装与源码本地部署） | 简单（打开网页即用，或一行命令本地启动） | [apps/squoosh.md](apps/squoosh.md) |
 | Anx Reader | 跨平台开源电子书阅读器（MIT）：支持 EPUB/MOBI/AZW3/FB2/TXT/PDF 6 种格式、原文译文逐段对照翻译、AI 总结思维导图、WebDAV 四端进度笔记同步、听书与阅读热力图 | Windows / macOS / Android / iOS | 简单（安装包、便携包或商店直接安装，AI 与同步按需自行配置） | [apps/anx-reader.md](apps/anx-reader.md) |
