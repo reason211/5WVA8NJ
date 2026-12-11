@@ -18,6 +18,7 @@
 
 | 软件 | 用来做什么 | 支持系统 | 难度 | 教程 |
 |---|---|---|---|---|
+| FluentCleaner | 原生 WinUI 3 开源 Windows 清理器（MIT）：0 广告 0 付费弹窗，内置 4,126 条社区规则 0.3 秒加载，删前看清每条路径、1:1 对接存储感知核算系统垃圾，另带 1 MB 经典版与简体中文 | Windows 10 / 11（Classic 版兼容 .NET 4.8 老电脑） | 简单（商店、winget 或官方便携 ZIP 解压即用） | [apps/fluentcleaner.md](apps/fluentcleaner.md) |
 | PasteMD | 一键将 Markdown 与 AI 网页回答完美贴入 Office 套件（AGPL-3.0）：内置 Pandoc 与 Lua 过滤引擎，按下快捷键自动转换加粗、表格、代码块和原生数学公式，直插 Word/WPS/Excel 光标位置，Windows 含自带 Pandoc 一体化安装包 | Windows（含 Pandoc 一体化包） / macOS | 简单（下载安装包运行，按 `Ctrl+Shift+B` 即用） | [apps/pastemd.md](apps/pastemd.md) |
 | FilmCraft | 纯 Rust 开源非线性视频剪辑工作台（Apache-2.0 / MIT）：不用另装 FFmpeg、无会员墙，内置三点剪辑与多轨时间线、色轮与示波器调色、90+ 特效、广播级响度监控、XML/AAF/OTIO 互通及 650+ 条 AI 可驱动命令 | Windows（含便携版） / macOS / Linux / FreeBSD / Web | 简单（安装包或便携解压即用） | [apps/filmcraft.md](apps/filmcraft.md) |
 | Sioyek | 专为学术论文与厚教材打造的开源 PDF 阅读器（GPL-3.0）：无超链接图表公式智能跳转（Smart Jump）、右键原地悬浮预览图表（Overview）、双屏同步传送门（Portals）、26 种高亮分类检索与单键字母书签 | Windows（含便携版） / macOS / Linux | 简单（解压便携包或安装即用，macOS 遇提示按常见问答清隔离属性） | [apps/sioyek.md](apps/sioyek.md) |
