@@ -182,6 +182,7 @@
 | System Informer | Windows 进程树、查文件占用解锁、网络与磁盘抓现行、GPU 温度监控 | 仅 Windows | 简单（含官方包校验） | [apps/systeminformer.md](apps/systeminformer.md) |
 | Deskreen | 手机平板电视扫码变电脑无线副屏，支持单窗口隔离投屏与自动画质调节 | Windows / macOS / Linux（接收端全浏览器免装） | 简单 | [apps/deskreen.md](apps/deskreen.md) |
 | qBittorrent | 无广告开源下载器：支持顺序下载、RSS 自动追更、定时限速与 WebUI 遥控 | Windows / macOS / Linux | 简单 | [apps/qbittorrent.md](apps/qbittorrent.md) |
+| Auto Dark Mode | 按日出日落自动切换 Windows 深浅色，同步换壁纸指针且玩游戏自动防闪屏 | 仅 Windows（10 22H2+ / 11） | 简单 | [apps/AutoDarkMode.md](apps/AutoDarkMode.md) |
 
 ---
 
