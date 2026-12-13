@@ -183,6 +183,7 @@
 | Deskreen | 手机平板电视扫码变电脑无线副屏，支持单窗口隔离投屏与自动画质调节 | Windows / macOS / Linux（接收端全浏览器免装） | 简单 | [apps/deskreen.md](apps/deskreen.md) |
 | qBittorrent | 无广告开源下载器：支持顺序下载、RSS 自动追更、定时限速与 WebUI 遥控 | Windows / macOS / Linux | 简单 | [apps/qbittorrent.md](apps/qbittorrent.md) |
 | Auto Dark Mode | 按日出日落自动切换 Windows 深浅色，同步换壁纸指针且玩游戏自动防闪屏 | 仅 Windows（10 22H2+ / 11） | 简单 | [apps/AutoDarkMode.md](apps/AutoDarkMode.md) |
+| Ventoy | 装一次 U 盘免反复格式化，直接拖入多个 ISO 镜像开机选单启动 | 制作支持 Win/Linux，引导支持全系统 | 简单 | [apps/Ventoy.md](apps/Ventoy.md) |
 
 ---
 
