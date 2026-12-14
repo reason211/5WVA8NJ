@@ -18,6 +18,7 @@
 
 | 软件 | 用来做什么 | 支持系统 | 难度 | 教程 |
 |---|---|---|---|---|
+| BatteryHub | 轻量级开源 Windows 无线外设电量托盘监控工具（GPL-3.0）：本体约 350 KB、内存约 2 MB，免装厂商全家桶直接显示罗技/雷蛇/海盗船/星闪键鼠耳机手柄电量百分比，支持 20% 红字提醒、30 天续航曲线、单软件音量与闲置蓝牙手柄自动断连 | Windows 10 / 11（单用户免管理员安装或便携包） | 简单（运行安装包或解压便携版即用） | [apps/batteryhub.md](apps/batteryhub.md) |
 | Spacedrive | Rust 编写的跨平台开源文件管理器与数字图书馆（Apache-2.0）：统一索引多设备与移动硬盘目录、拔盘离线照样秒搜、空格预览文档视频、照片打标签、空间气泡图与内容指纹查重 | Windows 10/11 / macOS / Linux | 简单（`.msi` / `.dmg` / `.deb` 安装即用） | [apps/spacedrive.md](apps/spacedrive.md) |
 | MangoDisk | 跨平台开源磁盘清理与空间分析工具（GPL-3.0）：深度扫描缓存、按文件内容查重自动保留一份防误删、大文件定位、空间分布与两次扫描变化对比、71 项系统优化与硬件监控 | Windows 10/11 / macOS 12.5+ / Linux | 简单（安装包、便携版或 brew/winget 即用） | [apps/mangodisk.md](apps/mangodisk.md) |
 | rustyfiles | Rust 编写的高性能桌面文件管理器（MIT）：多标签页与双窗格、压缩包当文件夹打开编辑、按空格秒预览、十万文件秒开不卡顿，支持局域网设备加密互传（Ferry） | Windows 11（x64 / ARM64） / macOS 26（测试版） | 简单（安装包、便携版或 dmg 即用） | [apps/rustyfiles.md](apps/rustyfiles.md) |
