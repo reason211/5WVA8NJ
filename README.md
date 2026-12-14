@@ -18,6 +18,7 @@
 
 | 软件 | 用来做什么 | 支持系统 | 难度 | 教程 |
 |---|---|---|---|---|
+| MangoDisk | 跨平台开源磁盘清理与空间分析工具（GPL-3.0）：深度扫描缓存、按文件内容查重自动保留一份防误删、大文件定位、空间分布与两次扫描变化对比、71 项系统优化与硬件监控 | Windows 10/11 / macOS 12.5+ / Linux | 简单（安装包、便携版或 brew/winget 即用） | [apps/mangodisk.md](apps/mangodisk.md) |
 | rustyfiles | Rust 编写的高性能桌面文件管理器（MIT）：多标签页与双窗格、压缩包当文件夹打开编辑、按空格秒预览、十万文件秒开不卡顿，支持局域网设备加密互传（Ferry） | Windows 11（x64 / ARM64） / macOS 26（测试版） | 简单（安装包、便携版或 dmg 即用） | [apps/rustyfiles.md](apps/rustyfiles.md) |
 | SoundSwitch | 开源 Windows 音频设备一键秒切与分流工具（GPL-3.0）：按热键一键秒切耳机与音箱并同步语音通信、按软件自动切换并恢复原音量、单软件独立分配输出设备、一键全麦静音防漏音，内置简体中文 | 仅 Windows 10 / 11（x64 / ARM64） | 简单（安装包、winget 或便携压缩包即用） | [apps/soundswitch.md](apps/soundswitch.md) |
 | FluentCleaner | 原生 WinUI 3 开源 Windows 清理器（MIT）：0 广告 0 付费弹窗，内置 4,126 条社区规则 0.3 秒加载，删前看清每条路径、1:1 对接存储感知核算系统垃圾，另带 1 MB 经典版与简体中文 | Windows 10 / 11（Classic 版兼容 .NET 4.8 老电脑） | 简单（商店、winget 或官方便携 ZIP 解压即用） | [apps/fluentcleaner.md](apps/fluentcleaner.md) |
